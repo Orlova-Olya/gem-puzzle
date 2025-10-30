@@ -150,7 +150,7 @@
             { imageUrl: 'Nu-pogodi.jpg', title: 'Ну погоди!' },
             { imageUrl: 'Vinni.jpg', title: 'Винни пух' },
             { imageUrl: 'Cheburashka.jpg', title: 'Чебурашка' },
-            { imageUrl: 'Snow-queen.jpg', title: 'Снежная королева' },
+            { imageUrl: 'Snow-Queen.jpg', title: 'Снежная королева' },
             { imageUrl: 'Bambi.jpg', title: 'Бэмби' },
             { imageUrl: 'Lolo.jpg', title: 'Приключения пингвиненка Лоло' },
             { imageUrl: 'Boniface.jpg', title: 'Каникулы Бонифация' },
