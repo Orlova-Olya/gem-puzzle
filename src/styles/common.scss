@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+
+  word-break: break-word;
+
+  font-family: "Raleway";
+
+  &:not(.bold) {
+    font-weight: 400;
+  }
+  &.bold {
+    font-weight: 600;
+  }
+}
+
+html {
+  height: 100%;
+
+  background-color: var(--white_fake);
+}
+
+body {
+  height: 100%;
+}
+
+#app {
+  height: 100%;
+}
+
+main {
+  flex-grow: 1;
+}
+
+a {
+  text-decoration: none;
+}
+
+button:not([disabled]) {
+  cursor: pointer;
+}
+
+
+//Отступы
+:root {
+  @media #{$desktop} {
+    --padding_x: calc((100% - 1110px)/2);
+  }
+  @media #{$tablet} {
+    --padding_x: 39px;
+  }
+  @media #{$small-tablet} {
+    --padding_x: 33px;
+  }
+  @media #{$mobile} {
+    --padding_x: 15px;
+  }
+}
+
+$padding_x: var(--padding_x);
+
+
+.padding-x-classic {
+  padding-right: var(--padding_x);
+  padding-left: var(--padding_x);
+}
+
+
+.h1 {
+  @media #{$desktop} {
+    font-size: 60px;
+  }
+  @media #{$tablet} {
+    font-size: 40px;
+  }
+  @media #{$small-tablet} {
+    font-size: 36px;
+  }
+  @media #{$mobile} {
+    font-size: 30px;
+  }
+}
+.h2 {
+  @media #{$desktop} {
+    font-size: 40px;
+  }
+  @media #{$tablet} {
+    font-size: 30px;
+  }
+  @media #{$small-tablet} {
+    font-size: 24px;
+  }
+  @media #{$mobile} {
+    font-size: 24px;
+  }
+}
+
+.text {
+  line-height: 150%;
+
+  @media #{$desktop} {
+    font-size: 18px;
+  }
+  @media #{$tablet} {
+    font-size: 18px;
+  }
+  @media #{$small-tablet} {
+    font-size: 16px;
+  }
+  @media #{$mobile} {
+    font-size: 14px;
+  }
+}

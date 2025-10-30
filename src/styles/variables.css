@@ -1,0 +1,13 @@
+html {
+  --white: #ffffff;
+  --white_fake: #f4f6f5;
+  --black_fake: #2c2d35;
+
+/*  */
+  --blue: #1e90ff;
+  --blue_bit-light: #4fa7ff;
+  --blue_light: #99ceff;
+  --blue_surer-light: #d1e9ff;
+  --blue_middle: rgb(24, 120, 216);
+  --blue_dark: rgb(0, 60, 120);
+}
